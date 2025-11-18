@@ -1,4 +1,4 @@
-# 🇺🇸 US Visa MLOps Pipeline  
+# US Visa MLOps Pipeline  
 End-to-End Machine Learning Pipeline | AWS | Docker | EC2 | ECR | MongoDB | CI/CD  
 
 This project is a **complete production-ready MLOps pipeline** for automating the US Visa Approval Prediction system.  
